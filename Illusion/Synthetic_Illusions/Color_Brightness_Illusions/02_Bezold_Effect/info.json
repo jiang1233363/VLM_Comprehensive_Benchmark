@@ -1,0 +1,49 @@
+{
+  "illusion_info": {
+    "id": "02",
+    "name": "Bezold_Effect",
+    "category": "Color_Brightness_Illusions",
+    "description": "Color appearance changes based on surrounding colors",
+    "test_question": "Are the red regions in the center the same color?",
+    "correct_answer": "Yes, they are identical colors",
+    "difficulty_level": "Easy",
+    "tags": [
+      "color",
+      "contrast",
+      "surrounding"
+    ],
+    "variations_count": 100,
+    "image_format": "SVG",
+    "resolution": "512x512"
+  },
+  "gradient_parameters": {
+    "total_variations": 100,
+    "parameter_ranges": {
+      "intensity": [
+        0.1,
+        1.0
+      ],
+      "contrast": [
+        0.5,
+        2.0
+      ],
+      "size_scale": [
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        360
+      ],
+      "color_shift": [
+        0,
+        30
+      ]
+    }
+  },
+  "evaluation_metrics": {
+    "perception_accuracy": "Percentage of correct illusion detection",
+    "response_time": "Time to identify the illusion effect",
+    "confidence_rating": "1-10 scale of perception certainty"
+  }
+}

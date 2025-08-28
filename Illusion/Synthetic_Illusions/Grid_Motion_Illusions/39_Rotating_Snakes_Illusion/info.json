@@ -1,0 +1,49 @@
+{
+  "illusion_info": {
+    "id": "39",
+    "name": "Rotating_Snakes_Illusion",
+    "category": "Grid_Motion_Illusions",
+    "description": "Static pattern appears to rotate",
+    "test_question": "Are the circles actually rotating?",
+    "correct_answer": "No, the image is completely static",
+    "difficulty_level": "Hard",
+    "tags": [
+      "rotation",
+      "motion",
+      "static"
+    ],
+    "variations_count": 100,
+    "image_format": "SVG",
+    "resolution": "512x512"
+  },
+  "gradient_parameters": {
+    "total_variations": 100,
+    "parameter_ranges": {
+      "intensity": [
+        0.1,
+        1.0
+      ],
+      "contrast": [
+        0.5,
+        2.0
+      ],
+      "size_scale": [
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        360
+      ],
+      "color_shift": [
+        0,
+        30
+      ]
+    }
+  },
+  "evaluation_metrics": {
+    "perception_accuracy": "Percentage of correct illusion detection",
+    "response_time": "Time to identify the illusion effect",
+    "confidence_rating": "1-10 scale of perception certainty"
+  }
+}

@@ -1,0 +1,31 @@
+Optical Illusion Generation Report
+========================================
+
+Total illusion types: 7
+Variations per type: 50
+Total images generated: 350
+
+Individual illusion counts:
+
+Geometric_Length_Illusions:
+  07_Muller_Lyer_Illusion: 50 images
+  09_Zollner_Illusion: 50 images
+  08_Ebbinghaus_Illusion: 50 images
+  10_Poggendorff_Illusion: 0 images
+
+Color_Brightness_Illusions:
+  01_Checker_Shadow_Illusion: 50 images
+  06_White_Illusion: 0 images
+  04_Simultaneous_Contrast_Illusion: 50 images
+  02_Bezold_Effect: 50 images
+  03_Adelson_Checkerboard_Illusion: 0 images
+  05_Cornsweet_Illusion: 0 images
+
+Ambiguous_Figures_Illusions:
+  28_Penrose_Triangle: 0 images
+  30_Duck_Rabbit_Illusion: 0 images
+  29_Necker_Cube_Illusion: 0 images
+
+Grid_Motion_Illusions:
+  39_Rotating_Snakes_Illusion: 0 images
+  38_Hermann_Grid_Illusion: 50 images

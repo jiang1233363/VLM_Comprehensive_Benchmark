@@ -1,0 +1,49 @@
+{
+  "illusion_info": {
+    "id": "10",
+    "name": "Poggendorff_Illusion",
+    "category": "Geometric_Length_Illusions",
+    "description": "Diagonal line appears misaligned behind rectangle",
+    "test_question": "Do the diagonal lines align?",
+    "correct_answer": "Yes, they are perfectly aligned",
+    "difficulty_level": "Medium",
+    "tags": [
+      "alignment",
+      "diagonal",
+      "occlusion"
+    ],
+    "variations_count": 100,
+    "image_format": "SVG",
+    "resolution": "512x512"
+  },
+  "gradient_parameters": {
+    "total_variations": 100,
+    "parameter_ranges": {
+      "intensity": [
+        0.1,
+        1.0
+      ],
+      "contrast": [
+        0.5,
+        2.0
+      ],
+      "size_scale": [
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        360
+      ],
+      "color_shift": [
+        0,
+        30
+      ]
+    }
+  },
+  "evaluation_metrics": {
+    "perception_accuracy": "Percentage of correct illusion detection",
+    "response_time": "Time to identify the illusion effect",
+    "confidence_rating": "1-10 scale of perception certainty"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "total_images": 1041,
+  "total_qa_pairs": 5577,
+  "categories_distribution": {
+    "B": 587,
+    "C": 245,
+    "A": 164,
+    "D": 26,
+    "E": 19
+  },
+  "difficulty_distribution": {
+    "0": 365,
+    "1": 457,
+    "2": 219
+  },
+  "question_types": {
+    "TF": 2213,
+    "select": 3364
+  }
+}

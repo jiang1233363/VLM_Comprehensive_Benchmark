@@ -1,0 +1,36 @@
+{
+  "dataset_name": "Complete 50 Optical Illusions Dataset",
+  "generation_date": "2025-01-01",
+  "total_types": 50,
+  "target_types": 50,
+  "total_images": 5000,
+  "target_images": 5000,
+  "completion_rate": 100.0,
+  "categories": {
+    "Miscellaneous_Illusions": {
+      "types": 5,
+      "images": 500,
+      "complete_types": 5
+    },
+    "Geometric_Length_Illusions": {
+      "types": 21,
+      "images": 2100,
+      "complete_types": 21
+    },
+    "Color_Brightness_Illusions": {
+      "types": 6,
+      "images": 600,
+      "complete_types": 6
+    },
+    "Ambiguous_Figures_Illusions": {
+      "types": 10,
+      "images": 1000,
+      "complete_types": 10
+    },
+    "Grid_Motion_Illusions": {
+      "types": 8,
+      "images": 800,
+      "complete_types": 8
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "illusion_info": {
+    "id": "28",
+    "name": "Penrose_Triangle",
+    "category": "Ambiguous_Figures_Illusions",
+    "description": "Impossible triangle that cannot exist in 3D",
+    "test_question": "Is this triangle possible in 3D space?",
+    "correct_answer": "No, it's geometrically impossible",
+    "difficulty_level": "Hard",
+    "tags": [
+      "impossible",
+      "3d",
+      "geometry"
+    ],
+    "variations_count": 100,
+    "image_format": "SVG",
+    "resolution": "512x512"
+  },
+  "gradient_parameters": {
+    "total_variations": 100,
+    "parameter_ranges": {
+      "intensity": [
+        0.1,
+        1.0
+      ],
+      "contrast": [
+        0.5,
+        2.0
+      ],
+      "size_scale": [
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        360
+      ],
+      "color_shift": [
+        0,
+        30
+      ]
+    }
+  },
+  "evaluation_metrics": {
+    "perception_accuracy": "Percentage of correct illusion detection",
+    "response_time": "Time to identify the illusion effect",
+    "confidence_rating": "1-10 scale of perception certainty"
+  }
+}

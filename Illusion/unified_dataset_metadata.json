@@ -1,0 +1,55 @@
+{
+  "dataset_info": {
+    "name": "Unified Optical Illusion Research Dataset",
+    "version": "1.0",
+    "description": "Combined dataset featuring synthetic parametric illusions and real-world illusion images with comprehensive QA annotations",
+    "creation_date": "2025-01-01",
+    "language": "English",
+    "license": "Mixed - see individual components"
+  },
+  "components": {
+    "synthetic_illusions": {
+      "source": "Local generation",
+      "type": "Parametric synthetic illusions",
+      "count": "50 types × 100 variations = 5,000 images",
+      "format": "PNG/SVG",
+      "features": [
+        "Controllable parameters",
+        "Gradient variations",
+        "Multiple categories"
+      ]
+    },
+    "illusionbench_dataset": {
+      "source": "IllusionBench research paper",
+      "type": "Real-world illusion images with QA",
+      "count": "1,041 images with 5,577 QA pairs",
+      "format": "PNG with JSON annotations",
+      "features": [
+        "Human-annotated",
+        "Multiple question types",
+        "Difficulty ratings"
+      ]
+    }
+  },
+  "categories_mapping": {
+    "synthetic_categories": [
+      "Color_Brightness_Illusions",
+      "Geometric_Length_Illusions",
+      "Ambiguous_Figures_Illusions",
+      "Grid_Motion_Illusions"
+    ],
+    "illusionbench_categories": [
+      "Classic_Cognitive_Illusion",
+      "Real_Scene_Illusion",
+      "No_Illusion",
+      "Ishihara_Color_Blindness",
+      "Trap_Illusion"
+    ]
+  },
+  "usage_scenarios": {
+    "research": "Academic research on visual perception and illusions",
+    "ai_training": "Training vision-language models on illusion understanding",
+    "evaluation": "Benchmarking model performance on visual boundary perception",
+    "education": "Teaching about optical illusions and visual perception"
+  }
+}

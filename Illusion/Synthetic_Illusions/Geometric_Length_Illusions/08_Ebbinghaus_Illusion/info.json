@@ -1,0 +1,49 @@
+{
+  "illusion_info": {
+    "id": "08",
+    "name": "Ebbinghaus_Illusion",
+    "category": "Geometric_Length_Illusions",
+    "description": "Circle size affected by surrounding circles",
+    "test_question": "Are the central circles the same size?",
+    "correct_answer": "Yes, they are identical in diameter",
+    "difficulty_level": "Easy",
+    "tags": [
+      "circles",
+      "size",
+      "context"
+    ],
+    "variations_count": 100,
+    "image_format": "SVG",
+    "resolution": "512x512"
+  },
+  "gradient_parameters": {
+    "total_variations": 100,
+    "parameter_ranges": {
+      "intensity": [
+        0.1,
+        1.0
+      ],
+      "contrast": [
+        0.5,
+        2.0
+      ],
+      "size_scale": [
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        360
+      ],
+      "color_shift": [
+        0,
+        30
+      ]
+    }
+  },
+  "evaluation_metrics": {
+    "perception_accuracy": "Percentage of correct illusion detection",
+    "response_time": "Time to identify the illusion effect",
+    "confidence_rating": "1-10 scale of perception certainty"
+  }
+}
